@@ -32,7 +32,7 @@ Please describe how you will analyze Twitter data including any analysis of Twee
 
 <br>
 
-3. アプリはツイート、リツイート、いいね、フォロー、ダイレクトメッセージ機能を使用しますか？(100文字以上) 2同様使用方法記載<br>
+**3. アプリはツイート、リツイート、いいね、フォロー、ダイレクトメッセージ機能を使用しますか？(100文字以上) 2同様使用方法記載**<br>
 (英文)<br>
 Will your app use Tweet, Retweet, like, follow, or Direct Message functionallty?
 
