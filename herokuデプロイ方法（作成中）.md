@@ -6,7 +6,7 @@
 
 ### 1. Webにてherokuアカウント作成
 
-###以後、ターミナル操作
+### 以後、ターミナル操作
 
 ### 2. herokuにデプロイしたいディレクトリに移動
 
@@ -32,5 +32,5 @@
 ### 環境変数設定方法
 `heroku config:set ENV_VAR="環境変数を指定" --app "アプリ名を指定"`
 
-#共同編集者追加方法
+# 共同編集者追加方法
 `heroku access:add ojoe@example.com`
