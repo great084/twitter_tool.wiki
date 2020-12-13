@@ -33,7 +33,7 @@
 `heroku config:set ENV_VAR="環境変数を指定" --app "アプリ名を指定"`
 
 ### herokuのデプロイ削除
-heroku apps:destroy --app アプリ名 --confirm アプリ名
+`heroku apps:destroy --app アプリ名 --confirm アプリ名`
 
 # 共同編集者追加方法
 `heroku access:add ojoe@example.com`
