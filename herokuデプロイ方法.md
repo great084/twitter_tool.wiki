@@ -13,8 +13,8 @@
 ### 3. `heroku login`
 
 ### 4. ローカルリポジトリとherokuアプリの紐付け
-　　　　- 新規アプリデプロイ　`heroku create`　➡︎　オーナー
-　　　　- すでにデプロイ済みのアプリに紐づけ　`git remote add heroku git@heroku.com:アプリ名.git`　➡︎　共同開発者
+- 新規アプリデプロイ　`heroku create`　➡︎　オーナー
+- すでにデプロイ済みのアプリに紐づけ　`git remote add heroku git@heroku.com:アプリ名.git`　➡︎　共同開発者
 
 ### 5. `bundle install`
 
