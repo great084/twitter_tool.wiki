@@ -20,7 +20,7 @@
 
 ### 7. `heroku run rake db:migrate`
 
-### 8. 実際にURLを叩き、Webページ確認
+### 8. `heroku open`
 
 以後、マージしたタイミングで6,8を繰り返す(適宜、7を実行)
 
