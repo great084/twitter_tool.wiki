@@ -21,7 +21,8 @@ herokuへのデプロイはgithubのmasterにマージされたタイミング�
 - DBのマイグレーション（Procfileへの設定による）
 
 ## 自動デプロイのログ確認方法
-以下のactiviyから、ビルドログを確認可能
+以下のactiviyから、ビルドログを確認可能<br />
+
 https://dashboard.heroku.com/apps/my-tweet-research/activity
 
 ## 手動で設定が必要な内容
@@ -36,7 +37,8 @@ local環境では、`.env`に記載していたが、herokuではconfigに設定
 
 - GUI(Web画面）で実施する場合
 
-以下のURLの「Config Vars」から設定する<br />
+以下のURLの「Config Vars」から設定する
+
 https://dashboard.heroku.com/apps/my-tweet-research/settings
 
 
