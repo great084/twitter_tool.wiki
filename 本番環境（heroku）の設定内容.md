@@ -1,5 +1,6 @@
 # heroku url
 - アプリ： https://my-tweet-research.herokuapp.com/
+  ※Bassi認証を設定済み
 - ダッシュボード： https://dashboard.heroku.com/apps/my-tweet-research
 
 アプリ名：my-tweet-research
@@ -41,49 +42,18 @@ local環境では、`.env`に記載していたが、herokuではconfigに設定
 
 https://dashboard.heroku.com/apps/my-tweet-research/settings
 
+## ログ確認方法
+- CLI(コマンドインターフェース）で確認する場合
 
-# 以下は、編集前の記事内容（今後削除予定）
+`heroku logs --app my-tweet-research`  #直近のログを表示
 
-```
-# 注意点
-- アプリはpostgresqlにて作成
-- 複数人開発の場合、共同編集者のメールアドレスの追加が必要（１番下参照）
+`heroku logs --tail --app my-tweet-research` #直近のログを表示＆自動更新
 
-# 初回操作
+- GUI(Web画面）で実施する場合
 
-### 1. Webにてherokuアカウント作成
+ダッシュボードの右上の「More」→「View logs」から確認
 
-### 以後、ターミナル操作
+## heroku上でbashを操作する場合
 
-### 2. herokuにデプロイしたいディレクトリに移動
+`heroku run bash --app my-tweet-research`
 
-### 3. `heroku login`
-
-### 4. ローカルリポジトリとherokuアプリの紐付け
-- 新規アプリデプロイ(オーナー)　`heroku create`
-- すでにデプロイ済みのアプリに紐づけ(共同開発者)　`heroku git:remote --app アプリ名`
-
-### 5. `bundle install`
-
-### 6. `git push heroku master`
-
-### 7. `heroku run rake db:migrate`
-
-### 8. `heroku open`
-
-以後、マージしたタイミングで6,8を繰り返す(適宜、7を実行)
-
-
-# その他herokuコマンド
-### 環境設定確認方法
-`heroku config`
-
-### 環境変数設定方法
-`heroku config:set ENV_VAR="環境変数を指定" --app "アプリ名を指定"`
-
-### herokuのデプロイ削除
-`heroku apps:destroy --app アプリ名 --confirm アプリ名`
-
-# 共同編集者追加方法
-`heroku access:add ojoe@example.com`
-```
