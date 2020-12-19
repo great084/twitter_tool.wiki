@@ -42,7 +42,7 @@ local環境では、`.env`に記載していたが、herokuではconfigに設定
 
 https://dashboard.heroku.com/apps/my-tweet-research/settings
 
-## ログ確認方法
+# herokuのログ確認方法
 - CLI(コマンドインターフェース）で確認する場合
 
 `heroku logs --app my-tweet-research`  #直近のログを表示
@@ -53,7 +53,7 @@ https://dashboard.heroku.com/apps/my-tweet-research/settings
 
 ダッシュボードの右上の「More」→「View logs」から確認
 
-## heroku上でbashを操作する場合
+# heroku上でbashを操作する場合
 
 `heroku run bash --app my-tweet-research`
 
